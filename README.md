@@ -44,12 +44,17 @@ I'm **Nishan Bajagain**, a full-stack developer who enjoys building software end
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nishan-bajagain&show_icons=true&theme=transparent&hide_border=true&title_color=8C6BAE&icon_color=D6A9E8&text_color=4A3B5C&bg_color=00000000" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nishan-bajagain&theme=transparent&hide_border=true&background=00000000&ring=8C6BAE&fire=D6A9E8&currStreakLabel=8C6BAE&sideLabels=4A3B5C&dates=4A3B5C" width="48%" />
+<img src="https://img.shields.io/github/followers/nishan-bajagain?label=Followers&style=for-the-badge&color=8C6BAE&labelColor=4A3B5C" />
+<img src="https://img.shields.io/github/stars/nishan-bajagain?label=Stars&style=for-the-badge&color=D6A9E8&labelColor=4A3B5C" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/nishan-bajagain&label=Public%20Repos&query=public_repos&style=for-the-badge&color=C9A0DC&labelColor=4A3B5C" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishan-bajagain&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=8C6BAE&text_color=4A3B5C" width="55%" />
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=nishan-bajagain&theme=transparent&hide_border=true&background=00000000&ring=8C6BAE&fire=D6A9E8&currStreakLabel=8C6BAE&sideLabels=4A3B5C&dates=4A3B5C" width="70%" />
 
 </div>
+
+> 💡 Swapped the old GitHub Stats / Top Languages cards for [shields.io](https://shields.io) badges — shields.io runs on much larger, more stable infrastructure than the small shared demo servers, so these numbers load reliably instead of throwing 402/503 errors.
 
 <br>
 
@@ -73,13 +78,17 @@ I'm **Nishan Bajagain**, a full-stack developer who enjoys building software end
 
 <br>
 
-## 🏆 Trophies
+## 🌟 Featured Work
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=nishan-bajagain&theme=onedark&hide_border=true&column=7&margin-w=12&margin-h=12&title=Commits,Stars,Repositories,Followers,PullRequest" />
+<a href="https://github.com/nishan-bajagain?tab=repositories&sort=stargazers">
+  <img src="https://img.shields.io/badge/View%20All%20Repositories-4A3B5C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
+
+> 💡 The old Trophies card was pulling from the same overloaded shared server as the Stats card, so it's been swapped out here. GitHub already displays your earned achievement badges (Pull Shark, Quickdraw, etc.) natively at the top of your profile — no extra widget needed for those.
 
 <br>
 
@@ -112,6 +121,18 @@ SETUP NOTES (delete this comment once done):
    b. Paste in the workflow from https://github.com/Platane/snk#-usage
    c. Commit — the Action will run on a schedule and generate the animated svg
 
-4. Feel free to trim sections (e.g. remove Trophies or Activity Graph) if you
-   want it shorter — everything is modular by section.
+4. Feel free to trim sections if you want it shorter — everything is modular
+   by section.
+
+5. Reliability note: the GitHub Stats / Top Languages / Trophies cards were
+   originally powered by a shared free demo server (github-readme-stats.vercel.app
+   and github-profile-trophy.vercel.app) that has been getting overloaded and
+   intermittently returning 402/503 errors across thousands of profiles — this
+   is a known, widely-reported issue, not something wrong with your file. This
+   version swaps those specific cards for shields.io badges, which run on much
+   larger infrastructure and don't have that problem. The Contribution Activity
+   graph and Snake animation use separate, currently-stable services, so they
+   were left as-is. If you ever want the original fancy stats card back with
+   guaranteed uptime, the permanent fix is self-hosting your own copy on Vercel
+   (takes about 5 minutes, free) — just ask and I'll walk you through it.
 -->

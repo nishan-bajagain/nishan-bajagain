@@ -1,77 +1,63 @@
 <div align="center">
 
-<!-- Wave banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E8,100:C9F0FF&height=220&section=header&text=Hi%20There!%20I'm%20Your%20Name%20✨&fontSize=42&fontColor=5A4A6F&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20💻%20🌸&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E8,50:D6C9FF,100:C9F0FF&height=250&section=header&text=Nishan%20Bajagain&fontSize=55&fontColor=4A3B5C&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20clean%2C%20reliable%20software&descAlignY=58&descSize=18" width="100%"/>
 
-<!-- Waving hand + typing -->
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="70">
+<br>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&duration=3000&pause=800&color=B98BC9&center=true&vCenter=true&width=600&lines=Welcome+to+my+cozy+corner+of+GitHub+%F0%9F%8C%B8;Full-Stack+Developer+%F0%9F%92%BB;I+turn+coffee+%E2%98%95+into+code;Always+learning%2C+always+building+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&duration=2800&pause=900&color=8C6BAE&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Turning+ideas+into+working+products;Clean+code+%7C+Thoughtful+design;Currently+building+%26+shipping+projects" alt="Typing SVG" />
 </a>
 
-</div>
+<br><br>
 
-<img src="https://raw.githubusercontent.com/aritraroy/aritraroy/master/gif3.gif" width="100%">
-
-<div align="center">
-  
-### 🌷 A little about me
-
-</div>
-
-- 🔭 I'm currently working on **cool full-stack projects**
-- 🌱 I'm currently learning **new frameworks & cloud tech**
-- 💬 Ask me about **JavaScript, React, Node.js, and APIs**
-- ⚡ Fun fact: **I debug better with a cup of tea in hand** 🍵
-- 🎯 Goal: **Build things that make people smile**
-
-<br>
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.png" width="400">
-</div>
-
-<br>
-
-## 🌸 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/YOUR-USERNAME" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-C9A0DC?style=for-the-badge&logo=github&logoColor=white&labelColor=B98BC9" />
-</a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-A0C4FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8CB8F0" />
-</a>
-<a href="https://your-portfolio-link.com" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-FFD6E8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=F5A6C9" />
-</a>
+<a href="https://github.com/nishan-bajagain"><img src="https://img.shields.io/badge/GitHub-4A3B5C?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/nishan-bajagain-83b888362/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.nishanbajagain.com.np/"><img src="https://img.shields.io/badge/Portfolio-D6A9E8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
 <br>
 
-## 🧸 My Toolbox
+## 👋 About Me
+
+I'm **Nishan Bajagain**, a full-stack developer who enjoys building software end-to-end — from designing clean interfaces to architecting reliable backends. I care about writing code that's easy to read, easy to maintain, and actually solves the problem it was built for.
+
+- 💼 Currently focused on building and shipping **full-stack web applications**
+- 🌱 Always learning — exploring new frameworks, tools, and best practices
+- 🎯 Interested in clean architecture, performance, and good UX
+- 📫 Reach me through **[LinkedIn](https://www.linkedin.com/in/nishan-bajagain-83b888362/)** or my **[portfolio](https://www.nishanbajagain.com.np/)**
+- 📈 **120+ contributions** in the last year — actively building, every week
+
+<br>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,mysql,python,git,figma,tailwind,vscode&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,mysql,postgres,python,git,github,figma,tailwind,vscode,docker&theme=light" />
 
 </div>
 
 <br>
 
-## 🍰 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=cobalt2&hide_border=true&bg_color=00000000&title_color=C9A0DC&icon_color=F5A6C9&text_color=D9D9D9" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true&background=00000000&ring=C9A0DC&fire=F5A6C9&currStreakLabel=C9A0DC" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=nishan-bajagain&show_icons=true&theme=transparent&hide_border=true&title_color=8C6BAE&icon_color=D6A9E8&text_color=4A3B5C&bg_color=00000000" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nishan-bajagain&theme=transparent&hide_border=true&background=00000000&ring=8C6BAE&fire=D6A9E8&currStreakLabel=8C6BAE&sideLabels=4A3B5C&dates=4A3B5C" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishan-bajagain&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=8C6BAE&text_color=4A3B5C" width="55%" />
+
+</div>
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=cobalt2&hide_border=true&bg_color=00000000&title_color=C9A0DC&text_color=D9D9D9" width="60%" />
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nishan-bajagain&theme=react-dark&hide_border=true&bg_color=00000000&color=8C6BAE&line=D6A9E8&point=4A3B5C" width="100%" />
 
 </div>
 
@@ -85,43 +71,47 @@
 
 </div>
 
-> Note: the snake animation above needs a one-time GitHub Action setup in your repo — [see instructions](https://github.com/Platane/snk) if it doesn't show yet.
+<br>
+
+## 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=nishan-bajagain&theme=onedark&hide_border=true&column=7&margin-w=12&margin-h=12&title=Commits,Stars,Repositories,Followers,PullRequest" />
+
+</div>
 
 <br>
 
-## 🏆 GitHub Trophies
-
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR-USERNAME&theme=flat&column=7&margin-w=15&margin-h=15&title=Commits,Stars,Repositories,Followers&no-frame=true" />
+### 💌 Thanks for visiting — let's build something great together.
+
+<img src="https://komarev.com/ghpvc/?username=nishan-bajagain&style=flat&color=8C6BAE&label=Profile+Views" />
 
 </div>
 
-<br>
-
-<div align="center">
-<img src="https://media.giphy.com/media/xTiTnHXbRoaZ1B1Mo8/giphy.gif" width="250">
-</div>
-
-<div align="center">
-  
-### 💌 Thanks for stopping by! Don't forget to leave a ⭐ if you like my work
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9F0FF,100:FFD6E8&height=150&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9F0FF,50:D6C9FF,100:FFD6E8&height=150&section=footer"/>
 
 <!--
-✨ HOW TO CUSTOMIZE THIS README ✨
-1. Replace every "YOUR-USERNAME" with your actual GitHub username.
-2. Replace "YOUR-LINKEDIN" and the portfolio link with your real profile URLs.
-3. Replace "Your Name" in the top banner text.
-4. Edit the "About me" bullet points to match you.
-5. Adjust the skillicons.dev list (i=...) to only the tech you actually use — full list: https://skillicons.dev
-6. To make the snake animation work: create a new file at
-   .github/workflows/snake.yml in this same repo, and paste in the workflow from
-   https://github.com/Platane/snk#-usage — then enable GitHub Actions.
-7. To create this special repo (if you haven't yet): make a new GitHub repo with
-   the EXACT same name as your username, check "Add a README file", and paste
-   this content in — GitHub automatically shows it on your profile page.
+SETUP NOTES (delete this comment once done):
+
+1. This README will only show on your GitHub profile if you:
+   - Create a new repo named EXACTLY "nishan-bajagain" (same as your username)
+   - Check "Add a README file" when creating it
+   - Paste this content into that repo's README.md
+
+2. Contribution count: GitHub doesn't allow a static "120 contributions" badge —
+   the stats/activity-graph/streak cards above pull your REAL, LIVE numbers
+   automatically once nishan-bajagain is a public username with public activity.
+   No manual updating needed, they refresh on every profile view.
+
+3. Snake animation: to make it animate (not just show a static grid), add a
+   GitHub Actions workflow. Steps:
+   a. In your nishan-bajagain repo, create .github/workflows/snake.yml
+   b. Paste in the workflow from https://github.com/Platane/snk#-usage
+   c. Commit — the Action will run on a schedule and generate the animated svg
+
+4. Feel free to trim sections (e.g. remove Trophies or Activity Graph) if you
+   want it shorter — everything is modular by section.
 -->

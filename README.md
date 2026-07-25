@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E8,50:D6C9FF,100:C9F0FF&height=250&section=header&text=Nishan%20Bajagain&fontSize=55&fontColor=4A3B5C&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20clean%2C%20reliable%20software&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E8,50:D6C9FF,100:C9F0FF&height=250&section=header&text=Nishan%20Bajagain&fontSize=55&fontColor=4A3B5C&animation=fadeIn&fontAlignY=38&desc=Student%20Developer%20%7C%20Learning%20by%20Building%20Real%20Projects&descAlignY=58&descSize=18" width="100%"/>
 
 <br>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&duration=2800&pause=900&color=8C6BAE&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Turning+ideas+into+working+products;Clean+code+%7C+Thoughtful+design;Currently+building+%26+shipping+projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&duration=2800&pause=900&color=8C6BAE&center=true&vCenter=true&width=650&lines=Plus-Two+Student+%7C+Aspiring+Developer;Currently+learning+Java;Built+with+TypeScript%2C+Next.js+%26+Kotlin;Learning+by+building%2C+one+commit+at+a+time" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -20,13 +20,13 @@
 
 ## 👋 About Me
 
-I'm **Nishan Bajagain**, a full-stack developer who enjoys building software end-to-end — from designing clean interfaces to architecting reliable backends. I care about writing code that's easy to read, easy to maintain, and actually solves the problem it was built for.
+I'm **Nishan Bajagain**, a +2 (higher secondary) student in Kathmandu, Nepal, learning to code by actually building things instead of just following tutorials.
 
-- 💼 Currently focused on building and shipping **full-stack web applications**
-- 🌱 Always learning — exploring new frameworks, tools, and best practices
-- 🎯 Interested in clean architecture, performance, and good UX
+- ☕ Currently learning **Java**
+- 🚀 Already shipping projects in **TypeScript / Next.js** and **Kotlin / Android**
+- 🌱 Exploring new frameworks and tools as I go
+- 🎯 Interested in full-stack web development and Android app development
 - 📫 Reach me through **[LinkedIn](https://www.linkedin.com/in/nishan-bajagain-83b888362/)** or my **[portfolio](https://www.nishanbajagain.com.np/)**
-- 📈 **120+ contributions** in the last year — actively building, every week
 
 <br>
 
@@ -34,7 +34,15 @@ I'm **Nishan Bajagain**, a full-stack developer who enjoys building software end
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,mysql,postgres,python,git,github,figma,tailwind,vscode,docker&theme=light" />
+**Building with**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,prisma,kotlin,androidstudio,git,github&theme=light" />
+
+<br><br>
+
+**Currently learning**
+
+<img src="https://skillicons.dev/icons?i=java&theme=light" />
 
 </div>
 
@@ -54,7 +62,7 @@ I'm **Nishan Bajagain**, a full-stack developer who enjoys building software end
 
 </div>
 
-> 💡 Swapped the old GitHub Stats / Top Languages cards for [shields.io](https://shields.io) badges — shields.io runs on much larger, more stable infrastructure than the small shared demo servers, so these numbers load reliably instead of throwing 402/503 errors.
+> 💡 These run on [shields.io](https://shields.io) badges rather than the old shared demo servers, so the numbers load reliably (no more random 402/503 errors) and refresh automatically — no manual updating needed.
 
 <br>
 
@@ -68,27 +76,48 @@ I'm **Nishan Bajagain**, a full-stack developer who enjoys building software end
 
 <br>
 
-## 🐍 Contribution Snake
+## 🌟 Featured Projects
+
+<table width="100%">
+<tr>
+<td width="100%">
+
+### 🎯 [api.peakplay](https://github.com/nishan-bajagain/api.peakplay)
+A full-stack web app built with Next.js, TypeScript, and Prisma — live at [apipeakplay.vercel.app](https://apipeakplay.vercel.app).
+
+<img src="https://img.shields.io/badge/Next.js-4A3B5C?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-4A3B5C?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-4A3B5C?style=flat-square&logo=prisma&logoColor=white" />
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+### 🎵 [laya-music](https://github.com/nishan-bajagain/laya-music)
+A native Android music player built with Kotlin & Jetpack Compose — extends the open-source Umihi Music project with YouTube Music streaming, offline downloads, and automated CI/CD APK releases via GitHub Actions.
+
+<img src="https://img.shields.io/badge/Kotlin-4A3B5C?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Jetpack%20Compose-4A3B5C?style=flat-square&logo=jetpackcompose&logoColor=white" /> <img src="https://img.shields.io/badge/Android-4A3B5C?style=flat-square&logo=android&logoColor=white" />
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+### 📦 [Hamro-Storage](https://github.com/nishan-bajagain/Hamro-Storage)
+An early-stage Next.js + TypeScript file storage app *("Hamro" means "our" in Nepali).*
+
+<img src="https://img.shields.io/badge/Next.js-4A3B5C?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-4A3B5C?style=flat-square&logo=typescript&logoColor=white" />
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" width="100%" />
-
-</div>
-
-<br>
-
-## 🌟 Featured Work
-
-<div align="center">
-
-<a href="https://github.com/nishan-bajagain?tab=repositories&sort=stargazers">
+<a href="https://github.com/nishan-bajagain?tab=repositories">
   <img src="https://img.shields.io/badge/View%20All%20Repositories-4A3B5C?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
-
-> 💡 The old Trophies card was pulling from the same overloaded shared server as the Stats card, so it's been swapped out here. GitHub already displays your earned achievement badges (Pull Shark, Quickdraw, etc.) natively at the top of your profile — no extra widget needed for those.
 
 <br>
 
@@ -101,38 +130,3 @@ I'm **Nishan Bajagain**, a full-stack developer who enjoys building software end
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9F0FF,50:D6C9FF,100:FFD6E8&height=150&section=footer"/>
-
-<!--
-SETUP NOTES (delete this comment once done):
-
-1. This README will only show on your GitHub profile if you:
-   - Create a new repo named EXACTLY "nishan-bajagain" (same as your username)
-   - Check "Add a README file" when creating it
-   - Paste this content into that repo's README.md
-
-2. Contribution count: GitHub doesn't allow a static "120 contributions" badge —
-   the stats/activity-graph/streak cards above pull your REAL, LIVE numbers
-   automatically once nishan-bajagain is a public username with public activity.
-   No manual updating needed, they refresh on every profile view.
-
-3. Snake animation: to make it animate (not just show a static grid), add a
-   GitHub Actions workflow. Steps:
-   a. In your nishan-bajagain repo, create .github/workflows/snake.yml
-   b. Paste in the workflow from https://github.com/Platane/snk#-usage
-   c. Commit — the Action will run on a schedule and generate the animated svg
-
-4. Feel free to trim sections if you want it shorter — everything is modular
-   by section.
-
-5. Reliability note: the GitHub Stats / Top Languages / Trophies cards were
-   originally powered by a shared free demo server (github-readme-stats.vercel.app
-   and github-profile-trophy.vercel.app) that has been getting overloaded and
-   intermittently returning 402/503 errors across thousands of profiles — this
-   is a known, widely-reported issue, not something wrong with your file. This
-   version swaps those specific cards for shields.io badges, which run on much
-   larger infrastructure and don't have that problem. The Contribution Activity
-   graph and Snake animation use separate, currently-stable services, so they
-   were left as-is. If you ever want the original fancy stats card back with
-   guaranteed uptime, the permanent fix is self-hosting your own copy on Vercel
-   (takes about 5 minutes, free) — just ask and I'll walk you through it.
--->
